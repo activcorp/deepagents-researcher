@@ -166,4 +166,12 @@ cython_debug/
 # Other 
 .langgraph_api/
 .vscode/
-.DS_Store
+.DS_Storeevidence/
+chroma_db/
+*.db
+*.log
+
+evidence/
+chroma_db/
+*.db
+*.log
